@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --color-background: #ffffff;
+  --color-foreground: #0f172a;
+  --color-primary: #0f172a;
+  --color-secondary: #64748b;
+  --color-accent: #dc2626;
+  --color-muted: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-divider: #cbd5e1;
+  
+  color-scheme: light;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.prose {
+  line-height: 1.8;
+  letter-spacing: 0.3px;
+}
+
+/* Premium Design Utilities */
+.ticker {
+  background: var(--color-accent);
+  color: white;
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  overflow: hidden;
+}
+
+.ticker-text {
+  display: inline-block;
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.read-more-btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid var(--color-foreground);
+  color: var(--color-foreground);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  transition: all 0.3s ease;
+}
+
+.read-more-btn:hover {
+  background-color: var(--color-foreground);
+  color: white;
+}
+
+.divider-line {
+  height: 1px;
+  background-color: var(--color-divider);
+}
+
+.number-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background-color: var(--color-accent);
+  color: white;
+  font-weight: 700;
+  font-size: 0.875rem;
+  border-radius: 50%;
+}
